@@ -1256,6 +1256,7 @@
 "hardware.monitor.externalDisk.empty" = "No external drives detected";
 "hardware.monitor.ringValue.used" = "Used";
 "hardware.monitor.ringValue.remaining" = "Remaining";
+"hardware.monitor.ringValue.pressure" = "Memory Pressure";
 "hardware.monitor.settings.temperatureMonitoring" = "CPU/GPU temperature monitoring";
 "hardware.monitor.settings.temperatureMonitoring.description" = "When off, CPU/GPU temperatures are no longer read, the rings show frequency or —, and the menu-bar ring choices hide temperature.";
 "hardware.monitor.ringCenter.cpu" = "CPU ring center";
@@ -1474,6 +1475,7 @@
 "hardware.detail.pressureNormal" = "Normal";
 "hardware.detail.pressureWarning" = "Warning";
 "hardware.detail.pressureCritical" = "Critical";
+"hardware.detail.pressureValue" = "%@ · %d%%";
 "hardware.detail.unavailable" = "Unavailable";
 "hardware.detail.estimated" = "Estimated";
 "settings.localPlugins.title" = "Local JSON Plugins";

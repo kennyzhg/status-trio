@@ -1257,6 +1257,7 @@
 "hardware.monitor.externalDisk.empty" = "لم يتم العثور على أقراص خارجية";
 "hardware.monitor.ringValue.used" = "مستخدم";
 "hardware.monitor.ringValue.remaining" = "متبقٍ";
+"hardware.monitor.ringValue.pressure" = "ضغط الذاكرة";
 "hardware.monitor.settings.temperatureMonitoring" = "مراقبة درجة حرارة CPU/GPU";
 "hardware.monitor.settings.temperatureMonitoring.description" = "عند الإيقاف، لن تُقرأ درجات حرارة CPU/GPU بعد الآن، وستعرض الحلقات التردد أو —، ولن يعرض اختيار حلقة شريط القوائم درجة الحرارة.";
 "hardware.monitor.ringCenter.cpu" = "منتصف حلقة CPU";
@@ -1475,6 +1476,7 @@
 "hardware.detail.pressureNormal" = "طبيعي";
 "hardware.detail.pressureWarning" = "تحذير";
 "hardware.detail.pressureCritical" = "حرج";
+"hardware.detail.pressureValue" = "%@ · %d%%";
 "hardware.detail.unavailable" = "غير متاح";
 "hardware.detail.estimated" = "مقدّر";
 "settings.localPlugins.title" = "إضافات JSON المحلية";

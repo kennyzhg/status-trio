@@ -1257,6 +1257,7 @@
 "hardware.monitor.externalDisk.empty" = "Внешние диски не найдены";
 "hardware.monitor.ringValue.used" = "Занято";
 "hardware.monitor.ringValue.remaining" = "Свободно";
+"hardware.monitor.ringValue.pressure" = "Давление памяти";
 "hardware.monitor.settings.temperatureMonitoring" = "Мониторинг температуры CPU/GPU";
 "hardware.monitor.settings.temperatureMonitoring.description" = "Если выключено, температура CPU/GPU не считывается, кольца показывают частоту или —, а в выборе кольца в строке меню больше нет температуры.";
 "hardware.monitor.ringCenter.cpu" = "Центр кольца CPU";
@@ -1475,6 +1476,7 @@
 "hardware.detail.pressureNormal" = "Норма";
 "hardware.detail.pressureWarning" = "Предупреждение";
 "hardware.detail.pressureCritical" = "Критично";
+"hardware.detail.pressureValue" = "%@ · %d%%";
 "hardware.detail.unavailable" = "Недоступно";
 "hardware.detail.estimated" = "Оценка";
 "settings.localPlugins.title" = "Локальные JSON-плагины";
